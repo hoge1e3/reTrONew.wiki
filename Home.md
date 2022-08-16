@@ -1,6 +1,6 @@
 # How to create/edit program
 
-- Open [Preview Page](https://run.tonyu.jp/?hoge_ship/reTrONew)
+- Open [Preview Page](https://run.tonyu.jp/?hoge_ship/reTrONew) (press Ctrl to open new tab)
 - Press "Edit Page" at the bottom
    - if you have already Edited once, confirmation dialog is shown.
 - The editor page(https://edit.tonyu.jp/) will be opened: 
