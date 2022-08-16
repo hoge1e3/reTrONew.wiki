@@ -15,6 +15,7 @@ Check collision with other object(s)
   - returns one of collided objects of *target*, if no objects are collided, return null(0)
 - Furture work: The size of collision is fixed to half size of the sprite. It will be able to change by [Configuration](Configuration)
 
+<a name="getkey"/>
 ## getkey(keyname)
 
 ## die()
