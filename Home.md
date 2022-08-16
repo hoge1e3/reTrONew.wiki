@@ -39,6 +39,6 @@
    - The objects are also represented as int16, which refer the address of [Objects](Objects in Memories)
    - The original Tonyu2 program can handle any types which JavaScript can handle, But user program written in reTrO-New should NOT use any variables other than int16 and object reference.
       - You cannot use floating point numbers, or integer values exceeds -0x8000 to 0x7fff. 
-      - Object reference is limited to refer objects which is instantiated from classes defined in the user program. For example, JavaScript arrays or plain objects cannot not be used.
+      - Object reference is limited to refer objects which is instantiated from classes defined in the user program. For example, JavaScript arrays or plain objects cannot not be referred.
    - As a not-so-far future work, library for float values, arrays and strings will be prepared. But the usage will be different from that of JavaScript.
 
