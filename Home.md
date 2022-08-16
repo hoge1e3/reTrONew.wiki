@@ -36,7 +36,7 @@
       - `c`: The number represents sprite color, corresponding to MSX1 Color Code(0-15)
 - Variables and types
    - Basically, all types of values should be 16-bit signed integer(int16).
-   - The object values are also represented as int16, which points the address of [Objects](Objects in Memories)
+   - The objects are also represented as int16, which points the address of [Objects](Objects in Memories)
    - The original Tonyu2 program can handle any types which JavaScript can handle, But user program written in reTrO-New should NOT use any variables other than int16 or object reference.
       - You cannot use floating point numbers, or integer values out of -0x8000 to 0x7fff. 
       - Object reference is limited to point objects which is instantiated from classes defined in the user program. For example, JavaScript array or plain object, are not be used.
