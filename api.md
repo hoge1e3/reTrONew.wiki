@@ -23,6 +23,7 @@ Check collision with other object(s)
 
 - Check key states
 - *keyname* is specified by string literal, currently only `"left"`, `"right"`, `"up"`, `"down"` and `"space"` are supported. 
+- Returns 0 if the key is not pressed, 1 if the key is just pressed now, 2 if the key is pressed continuously.
 
 ## die()
 
