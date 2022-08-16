@@ -1,6 +1,6 @@
 # How to create/edit program
 
-- Open https://run.tonyu.jp/?hoge_ship/reTrONew
+- Open <a target="retronew" href="https://run.tonyu.jp/?hoge_ship/reTrONew">https://run.tonyu.jp/?hoge_ship/reTrONew</a>
 - Press "Edit Page" at the bottom
    - if you have already Edited once, confirmation dialog is shown.
 - The editor page(https://edit.tonyu.jp/) will be opened: 
