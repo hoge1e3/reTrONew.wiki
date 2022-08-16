@@ -25,4 +25,11 @@
    - When `update();` method is called, the thread yields processing to other threads
    - When main methods are finished, Object stops their processing but Object is still alive.
    - Object is destoryed when `die();` method is called
-- 
+- Automatic sprite rendering
+   - When a object is created, it is shown as a 'sprite' to the gamescreen.
+   - In, reTrO-New, the following fields(integers) are reserved to represend sprite attributes
+      - `x`, `y`: Sprite Positions
+      - `p`: [Sprite Patterns](Sprite Patterns)
+      - `c`: Sprite Color, corresponding to MSX1 Color Code
+
+            
