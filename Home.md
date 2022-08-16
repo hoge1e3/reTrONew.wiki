@@ -9,8 +9,9 @@
 
 - Select files you want to edit from filelist at left
    - The folders(ends with /) is system files, leave it. (If you mistakenly selected, return to top by select [Up]) 
-- Menu "Run" runs the program in Tonyu2(Run program in Javascript, NOT MSX, It is for preview behaviors)
-- After Run, the button "to MSXPen" will generate the assembler code (will assembled by [pasmo](https://pasmo.speccy.org/)).
+- Select Menu "Run" and select starting class. Then, the program runs in "Preview mode".
+   - Preview mode is executed by Tonyu2(Run program in Javascript, NOT MSX)
+- While running in preview mode, press the button "to MSXPen" to generate the assembler code (will assembled by [pasmo](https://pasmo.speccy.org/)).
    - The assemble code can be pasted at [MSXPen](https://msxpen.com/codes/-N8klu22ZKY0trVaYX66) site. 
    - Run the WebMSX emulator in MSXPen page and your program runs in MSX!
 
