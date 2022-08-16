@@ -10,7 +10,9 @@
 - Select files you want to edit from filelist at left
    - The folders(ends with /) is system files, leave it. (If you mistakenly selected, return to top by select [Up]) 
 - Menu "Run" runs the program in Tonyu2(Run program in Javascript, NOT MSX, It is for preview behaviors)
-  
+- After Run, the button "to MSXPen" will generate the assembler code (will assembled by [pasmo](https://pasmo.speccy.org/)).
+   - The assemble code can be pasted at [MSXPen](https://msxpen.com/codes/-N8klu22ZKY0trVaYX66) site. 
+   - Run the WebMSX emulator in MSXPen page and your program runs in MSX!
 
 ## Programming Guide
 
@@ -32,5 +34,5 @@
       - `y`: Vertical Position, 0 for the top, 192 for the bottom, the range can change by [Configurations](Configurations) 
       - `p`: The number represents [Sprite patterns](SpritePatterns)
       - `c`: The number represents sprite color, corresponding to MSX1 Color Code(0-15)
-
-            
+- Variables and types
+   - The user program (Running at both Tonyu2
