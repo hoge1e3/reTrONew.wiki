@@ -35,4 +35,6 @@
       - `p`: The number represents [Sprite patterns](SpritePatterns)
       - `c`: The number represents sprite color, corresponding to MSX1 Color Code(0-15)
 - Variables and types
-   - The user program (Running at both Tonyu2
+   - Basically, all types of values should be 16-bit signed integer(int16).
+   - The object values are also represented as int16, which points the address of [Objects](Objects in Memories)   
+   - The original Tonyu2 program can handle any types which JavaScript can handle, But user program written in reTrO-New should NOT use any variables other than int16, even floating point numbers, or integer values out of -0x8000 to 0x7fff.
