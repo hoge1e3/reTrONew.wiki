@@ -14,7 +14,11 @@
 
 ## Programming Guide
 
-- Language Tonyu2 is Alt-JS almost grammer is similar to JavaScript
+- Language 'Tonyu2' is Alt-JS. Almost grammer is similar to JavaScript
 - There are some difference from JS
    - A file represents a 'class' in which 'main' method is written as top level statements.
    - Variables declared in 'main' methods are 'fields'
+- Supports pseud-parallel processing
+   - Each object has its own 'thread'.
+   - When a object is created, the thread is attached and it run 'main' methods automatically
+   - When `update();` method is called, the thread yields processing to other threads
