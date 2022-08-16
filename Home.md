@@ -28,7 +28,8 @@
 - Automatic sprite rendering
    - When a object is created, it is shown as a 'sprite' to the gamescreen.
    - In, reTrO-New, the following fields(integers) are reserved to represend sprite attributes
-      - `x`, `y`: Sprite Positions
+      - `x`: Horizontal Position, 0 for left side, 511 the right side, the range can change by [Configurations](Configurations) 
+      - `y`: Vertical Position, 0 for the top, 192 for the bottom, the range can change by [Configurations](Configurations) 
       - `p`: [Sprite Patterns](SpritePatterns)
       - `c`: Sprite Color, corresponding to MSX1 Color Code
 
