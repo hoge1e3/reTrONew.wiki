@@ -11,3 +11,10 @@
    - The folders(ends with /) is system files, leave it. (If you mistakenly selected, return to top by select [Up]) 
 - Menu "Run" runs the program in Tonyu2(Run program in Javascript, NOT MSX, It is for preview behaviors)
   
+
+## Programming Guide
+
+- Language Tonyu2 is Alt-JS almost grammer is similar to JavaScript
+- There are some difference from JS
+   - A file represents a 'class' in which 'main' method is written as top level statements.
+   - Variables declared in 'main' methods are 'fields'
