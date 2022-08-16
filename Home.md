@@ -29,7 +29,7 @@
    - When a object is created, it is shown as a 'sprite' to the gamescreen.
    - In, reTrO-New, the following fields(integers) are reserved to represend sprite attributes
       - `x`, `y`: Sprite Positions
-      - `p`: [Sprite Patterns](Sprite Patterns)
+      - `p`: [Sprite Patterns](SpritePatterns)
       - `c`: Sprite Color, corresponding to MSX1 Color Code
 
             
