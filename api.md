@@ -1,11 +1,18 @@
 # List of Methods 
 
 ## update()
+End current process of thread and yields to other thread(object)
 
 ## updateEx(n)
+Repeat `update()` *n* times.
 
 ## crashTo(target)
+Check collision with other object(s)
 
+- If *target* is an object reference, check whether this object and *target* are collided.
+  - returns true(other than 0) or false(0)
+- If *target* is a class, check whether this object and any objects of *target* are collided. 
+  - returns one of collided objects of *target*, if no objects are collided, return null(0)
 
 ## getkey(keyname)
 
