@@ -1,3 +1,5 @@
+[Home](Home)
+
 # List of Methods 
 
 ## update()
@@ -18,6 +20,9 @@ Check collision with other object(s)
 <a name="getkey"/>
 
 ## getkey(keyname)
+
+- Check key states
+- *keyname* is specified by string literal, currently only `"left"`, `"right"`, `"up"`, `"down"` and `"space"` are supported. 
 
 ## die()
 
