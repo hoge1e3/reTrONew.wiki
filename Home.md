@@ -20,5 +20,6 @@
    - Variables declared in 'main' methods are 'fields'
 - Supports pseud-parallel processing
    - Each object has its own 'thread'.
+   - Objects are created using `new Class{field: value, .... };`
    - When a object is created, the thread is attached and it run 'main' methods automatically
    - When `update();` method is called, the thread yields processing to other threads
