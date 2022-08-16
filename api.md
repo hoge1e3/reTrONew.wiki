@@ -27,6 +27,14 @@ Check collision with other object(s)
 
 ## die()
 
+- Destroy the thread and erase sprite.
+- You can also destroy other object *t* using `t.die()`
+
 ## screenOut()
 
+- Check whether this object is out of screen
+- Retruns true(nonzero) or false(0)
+
 ## onUpdate 
+
+- A callback when `update()` or `updateEx(n)` is called.
