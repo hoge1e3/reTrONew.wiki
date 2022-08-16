@@ -13,6 +13,7 @@ Check collision with other object(s)
   - returns true(other than 0) or false(0)
 - If *target* is a class, check whether this object and any objects of *target* are collided. 
   - returns one of collided objects of *target*, if no objects are collided, return null(0)
+- Furture work: The size of collision is fixed to half size of the sprite. It will be able to change by [Configuration](Configuration)
 
 ## getkey(keyname)
 
