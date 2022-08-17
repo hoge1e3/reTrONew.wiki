@@ -14,6 +14,7 @@
 - While running in preview mode, press the button "to MSXPen" to generate the assembler code (will assembled by [pasmo](https://pasmo.speccy.org/)).
    - The assemble code can be pasted at [MSXPen](https://msxpen.com/codes/-N8klu22ZKY0trVaYX66) site. 
    - Run the WebMSX emulator in MSXPen page and your program runs in MSX!
+- You can also [share your program with source code](export)
 
 ## Programming Guide
 
