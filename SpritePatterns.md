@@ -21,7 +21,7 @@
 - Drag and drop the png file to the 'Image List' dialog.
 - In current version, the name below the image on 'Image List' dialog should be `$pat_spr` and put it to the first of the list, (order can be changed by ← or →　button)
 
-## Sample sprite file
+## Sample png file
 
 ![spr](https://user-images.githubusercontent.com/702891/185021142-c894e681-1155-40b4-9bd4-d7ed795a7e6a.png)
  
