@@ -17,4 +17,4 @@ If the user name is appeared at the top page, registration complete.
 
 <img width="717" alt="2022-08-17_15h38_55" src="https://user-images.githubusercontent.com/702891/185052675-a0ac0b16-1faf-4321-952c-349964e2c0ec.png">
 
-Then, you can [export](export) your reTrO-New projects.
+Now, you can [export](export) your reTrO-New projects.
