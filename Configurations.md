@@ -1,4 +1,4 @@
-# Configuration
+# Configurations
 
 Open `MBoot` class located in `asm/` folder 
 <img width="416" alt="2022-08-17_10h12_44" src="https://user-images.githubusercontent.com/702891/185012966-60283135-aac3-44a5-a4d3-f462d8f9d296.png">
