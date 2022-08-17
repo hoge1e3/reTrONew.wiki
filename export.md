@@ -8,3 +8,5 @@ Select "Publish" -> "Export as HTML" Menu
  
 <img width="490" alt="image" src="https://user-images.githubusercontent.com/702891/185022200-7ce9d37c-8818-49a7-9617-60b855e8abbb.png">
 
+- And press "Quick Upload"
+- And select "[Click To Complete Quick Upload]"
