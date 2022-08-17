@@ -17,5 +17,5 @@
 
 - Create a png file named spr.png, 256x64 with alpha channels
 - The dots of a sprite are represented by the presence or absence of an alpha channel. Color does not matter.
-- In current version, filename should be 'spr.png' and put it to the first in the "Image List" dialog, (order can be changed by ← or →　button)
+- In current version, the name below the image on 'Image List' dialog should be `$pat_spr` and put it to the first of the list, (order can be changed by ← or →　button)
  
