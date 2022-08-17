@@ -3,8 +3,8 @@ To change configuration Open `MBoot` class located in `asm/` folder
 <img width="416" alt="2022-08-17_10h12_44" src="https://user-images.githubusercontent.com/702891/185012966-60283135-aac3-44a5-a4d3-f462d8f9d296.png">
 
 - `spr.scale` : changes the ratio of the coordinates represented by the field `x` and `y` to the actual MSX sprite corrdinates.
-   - The horizontal position(`x`) on right side of screen will be `256*(2^spr.scale)`
-   - The vertical position(`y`) at bottom of screen will be `192*(2^spr.scale)`
+   - The horizontal position(`x`) on right side of screen will be `256 << spr.scale`
+   - The vertical position(`y`) at bottom of screen will be `192 << spr.scale`
 - `th.count` : limits the max number of threads(=objects)
    - The value must not exceed 32, the number of sprites that MSX can display.  
    - Larger values increase memory usage for threads(=objects) and reduce the space available for user programs. See (Memory maps)[memmap] for details.
@@ -14,3 +14,6 @@ To change configuration Open `MBoot` class located in `asm/` folder
       - This allows for more efficient collision detection, used in [crashTo](api#crashTotarget)
       - However, since the fixed memory area cannot be allocated to objects other than those of the specified class, memory usage efficiency may be reduced. 
           - For example, if 10 areas are reserved for player bullets and 10 for enemy bullets, these areas cannot be used for objects of other classes, even if the total number of player and enemy bullets is less than 20.
+- `crashTo.size` : optional, changes the size of collision. used in [crashTo](api#crashTotarget)
+   - Default values is `8 << spr.scale `
+   - Two objects `a` and `b` are collided if `|a.x-b.x| <= crashTo.size && |a.y-b.y| <= crashTo.size `
