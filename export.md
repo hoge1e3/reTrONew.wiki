@@ -1,9 +1,8 @@
 ## Preparation
 You have to register and login to ["project board"](https://www.tonyu.jp/project/login.cgi?) 
-(Currently Japanese only, the easiest way is use "Googleを使ってログイン")
+(Currently main language is Japanese, The minimum instruction to user registation is shown in English)
 
-<img width="521" alt="image" src="https://user-images.githubusercontent.com/702891/185022524-79978426-711f-41a9-a6d6-267524db4230.png">
-
+<img width="692" alt="2022-08-17_15h29_56" src="https://user-images.githubusercontent.com/702891/185051976-85e83e72-3a6b-492c-a72f-b8412a165870.png">
 
 ## To export
 Select "Publish" -> "Export as HTML" Menu on the reTrO-Nyu project.
