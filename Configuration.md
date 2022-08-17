@@ -1,5 +1,8 @@
 # Configuration
 
 Open `MBoot` class located in `asm/` folder 
+<img width="416" alt="2022-08-17_10h12_44" src="https://user-images.githubusercontent.com/702891/185012966-60283135-aac3-44a5-a4d3-f462d8f9d296.png">
 
-<img width="419" alt="2022-08-17_10h11_13" src="https://user-images.githubusercontent.com/702891/185012815-e62b50d8-c98d-4c3c-9a0a-4dcee99dc068.png">
+- `spr.scale` : This option changes the ratio of the coordinates represented by the field 'x' and 'y' to the actual MSX sprite corrdinates.
+   - The horizontal position on right side of screen will be `256*(2^spr.scale)`
+   - The vertical position at bottom of screen will be `192*(2^spr.scale)`
