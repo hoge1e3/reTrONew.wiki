@@ -16,7 +16,7 @@ Check collision with other object(s)
 - If *target* is a class, check whether this object and any objects of *target* are collided. 
   - returns one of collided objects of *target*, if no objects are collided, return null(0)
 - The size of collision is half size of the sprite. It can be changed by [Configurations](Configurations)
-- Furture work: The size of collision will be able to vary by objects.
+- Furture work: It will be possible to change the size of the collision depending on the object.
 
 <a name="getkey"/>
 
