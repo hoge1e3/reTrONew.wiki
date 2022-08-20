@@ -43,10 +43,12 @@ Check collision with other object(s)
 ## map_set(column, row, p)
 - Set MapChip(BG) at `column`,`row`, with character code `p`
 ## map_get(column, row)
-- Get character code at MapChip(BG) at `column`,`row`
+- Get character code of MapChip(BG) at `column`,`row`
 ## map_setAt(x,y,p)
 - Set MapChip(BG) at specified sprite corrdinates(`x`, `y`), with character code `p`
 ## map_getAt(x,y)
 - Get character code of MapChip(BG) at specified sprite corrdinates(`x`, `y`)
 
-
+## div(x,y)
+- Returns x/y as integer, if the program is running in MSX, same as x/y. 
+- In preview mode, x/y may be float. It is recommended to use To keep compatibility between preview mode and MSX
