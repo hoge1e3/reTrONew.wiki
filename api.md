@@ -39,3 +39,14 @@ Check collision with other object(s)
 ## onUpdate 
 
 - A callback when `update()` or `updateEx(n)` is called.
+
+## map_set(x,y,p)
+- Set MapChip(BG) at `x`(column),`y`(row), with character code `p`
+## map_get(x,y)
+- Get character code at MapChip(BG) at `x`(column),`y`(row)
+## map_setAt(x,y,p)
+- Set MapChip(BG) at specified sprite corrdinates(`x`, `y`), with character code `p`
+## map_get(x,y)
+- Get character code of MapChip(BG) at specified sprite corrdinates(`x`, `y`)
+
+
