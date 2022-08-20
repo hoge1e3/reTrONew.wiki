@@ -52,3 +52,8 @@ Check collision with other object(s)
 ## div(x,y)
 - Returns x/y as integer, if the program is running in MSX, same as x/y. 
 - Since in preview mode x/y may be float. It is recommended to use this to keep compatibility between preview mode and MSX
+## rnd(n)
+- returns integer random number between 0 to n-1
+## abs(n)
+- returns absolute value of n
+
