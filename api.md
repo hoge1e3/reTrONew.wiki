@@ -51,4 +51,4 @@ Check collision with other object(s)
 
 ## div(x,y)
 - Returns x/y as integer, if the program is running in MSX, same as x/y. 
-- In preview mode, x/y may be float. It is recommended to use To keep compatibility between preview mode and MSX
+- Since in preview mode x/y may be float. It is recommended to use to keep compatibility between preview mode and MSX
