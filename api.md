@@ -40,10 +40,10 @@ Check collision with other object(s)
 
 - A callback when `update()` or `updateEx(n)` is called.
 
-## map_set(x,y,p)
-- Set MapChip(BG) at `x`(column),`y`(row), with character code `p`
-## map_get(x,y)
-- Get character code at MapChip(BG) at `x`(column),`y`(row)
+## map_set(column, row, p)
+- Set MapChip(BG) at `column`,`row`, with character code `p`
+## map_get(column, row)
+- Get character code at MapChip(BG) at `column`,`row`
 ## map_setAt(x,y,p)
 - Set MapChip(BG) at specified sprite corrdinates(`x`, `y`), with character code `p`
 ## map_getAt(x,y)
