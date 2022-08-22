@@ -27,5 +27,6 @@
 
 ## Sample png file
 
-![spr](https://user-images.githubusercontent.com/702891/185021142-c894e681-1155-40b4-9bd4-d7ed795a7e6a.png)
+![font](https://user-images.githubusercontent.com/702891/185859512-29b236c8-1ab0-4cc9-b0ff-c9d9294ff088.png)
+
  
