@@ -1,7 +1,7 @@
 
-# Map Chip BG Patterns 
+# Map Chip (BG) Patterns 
 
-## To select sprite pattern 
+## To select BG pattern 
 - Open 'Window' -> 'Image List' menu
 - 'Image List' dialog will shown
 - Click the image named `$pat_font` on 'Image List' dialog
@@ -14,7 +14,7 @@
 
 <img width="631" alt="image" src="https://user-images.githubusercontent.com/702891/185858279-a15c7265-6903-48d9-8317-bedbfae2b0ad.png">
 
-## To use your original sprite pattern
+## To use your original BG pattern
 
 - Create a png file named font.png, 256x64.
 - BG will be separated to 8x8 chips
