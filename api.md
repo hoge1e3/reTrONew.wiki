@@ -41,7 +41,8 @@ Check collision with other object(s)
 - A callback when `update()` or `updateEx(n)` is called.
 
 ## map_set(column, row, p)
-- Set MapChip(BG) at `column`,`row`, with character code `p`
+- Set MapChip(BG) at `column`,`row`, with character code `p`, 
+ - See [Map Chip Patterns](Map-Chip(BG)-Patterns) to change graphics of BG.
 ## map_get(column, row)
 - Get character code of MapChip(BG) at `column`,`row`
 ## map_setAt(x,y,p)
