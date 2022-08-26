@@ -1,4 +1,4 @@
-"Project Board" is a Website that you can publish your work.
+"Project Board" is a Website that you can publish your [export](export)ed work.
 
 # How to register to "Project Board"
 
