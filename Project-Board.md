@@ -1,3 +1,5 @@
+"Project Board" is a Website that you can publish your work.
+
 # How to register to "Project Board"
 
 Go to [Login](https://www.tonyu.jp/project/login.cgi?) page, and select 「Log in with Google」or 「Log in with Twitter」
