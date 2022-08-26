@@ -1,5 +1,7 @@
 ## Preparation
-You have to register and login to ["Project Board"](Project-Board) 
+
+- If you have a your own website, the work can be uploaded 
+- If you don't have a your own website, register and login to ["Project Board"](Project-Board) 
 (Currently main language is Japanese, The minimum instruction to user registation is shown in English)
 
 ## To export
@@ -11,3 +13,5 @@ Select "Publish" -> "Export as HTML" Menu on the reTrO-Nyu project.
   - Users can edit the codes, but the content is copied not to overwrite your content.
 - And press "Quick Upload"
 - And select "[Click To Complete Quick Upload]"
+
+- If you upload your work to your Website, just copy content of HTML and save single HTML file.
