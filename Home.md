@@ -47,5 +47,6 @@
       - You cannot use floating point numbers, or integer values exceeds -0x8000 to 0x7fff. 
       - Object reference is limited to refer objects which is instantiated from classes defined in the user program. For example, JavaScript arrays or plain objects cannot not be referred.
       - You cannot write string litrals except specific methods (for example [getkey](api#getkeykeyname) method can specify key name by string literal)
-   - As a not-so-far future work, library for float values, arrays and strings will be prepared. But the usage will be different from that of JavaScript.
+   - Arrays should be set up in [Configurations](Configurations).  
+   - As a not-so-far future work, library for float values, strings will be prepared. But the usage will be different from that of JavaScript.
 - See also [List of methods](api)
