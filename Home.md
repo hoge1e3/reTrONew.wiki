@@ -22,6 +22,9 @@
 - There are some difference from JS
    - A file represents a 'class' in which 'main' method is written as top level statements.
    - Variables declared in 'main' methods are 'fields'
+   - A `function` declaration is defined as a method
+     - In current version, parameters or local variables cannot be used yet.
+   - Variable starts with `$` is a global variable. It is shared between all classes.
 - Supports pseud-parallel processing
    - Each object has its own 'thread'.
    - Objects are created using `new Class{field: value, .... };`.
