@@ -21,3 +21,5 @@ To change configuration Open `Config` class
   - The value shoule be a plain JS object 
      - the key is the global variable name(begins with `$`)
      - The value is either single number which indicate size of array or array literal with initialized values.
+  - example:
+     - If configure as `"intArrays": {  "$colors": [9,7,3,11]  }`, You can read/write like `c=$colors[0];` or `$color[i]=3;` in your program, 
