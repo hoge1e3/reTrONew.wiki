@@ -1,4 +1,4 @@
-To change configuration Open `MBoot` class located in `asm/` folder 
+To change configuration Open `Config` class 
 
 <img width="416" alt="2022-08-17_10h12_44" src="https://user-images.githubusercontent.com/702891/185012966-60283135-aac3-44a5-a4d3-f462d8f9d296.png">
 
@@ -17,3 +17,7 @@ To change configuration Open `MBoot` class located in `asm/` folder
 - `crashTo.size` : optional, changes the size of collision. used in [crashTo](api#crashTotarget)
    - Default values is `8 << spr.scale `
    - Two objects `a` and `b` are collided if `|a.x-b.x| <= crashTo.size && |a.y-b.y| <= crashTo.size `
+- `intArrays` : optional. Allocates global static int16 arrays. Length cannot be changed.
+  - The value shoule be a plain JS object 
+     - the key is the global variable name(begins with `$`)
+     - The value is either single number which indicate size of array or array literal with initialized values.
