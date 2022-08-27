@@ -22,4 +22,4 @@ To change configuration Open `Config` class
      - the key is the global variable name(begins with `$`)
      - The value is either single number which indicate size of array or array literal with initialized values.
   - example:
-     - If configure as `"intArrays": {  "$colors": [9,7,3,11]  }`, You can read/write like `c=$colors[0];` or `$color[i]=3;` in your program, if the index is negative or bigger than 3, the result is undefined.
+     - If configure as `"intArrays": {  "$colors": [9,7,3,11]  }`, You can read/write like `c=$colors[0];` or `$color[i]=15;` in your program, if the index is negative or bigger than 3, the result is undefined.
