@@ -38,7 +38,7 @@
    - When a object is created, it is shown as a 'sprite' to the gamescreen.
    - In, reTrO-New, the following fields(integers) are reserved to represend sprite attributes
       - `x`: Horizontal Position, 0 for left side, 512 the right side, the range can change by [Configurations](Configurations) 
-      - `y`: Vertical Position, 0 for the top, 192 for the bottom, the range can change by [Configurations](Configurations) 
+      - `y`: Vertical Position, 0 for the top, 384 for the bottom, the range can change by [Configurations](Configurations) 
       - `p`: The number represents [Sprite patterns](SpritePatterns)
       - `c`: The number represents sprite color, corresponding to MSX1 Color Code(0-15)
 - Variables and types
