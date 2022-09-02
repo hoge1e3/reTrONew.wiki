@@ -65,3 +65,8 @@ Check collision with other object(s)
 ## locate(x,y)
 - set cursor position of print  
 
+## sound_vol(ch, vol)
+- set PSG sound volume ch=0,1,2 vol=0...15
+## sound_scale(ch, scale)
+- set PSG sound frequency with musical scale ch=0,1,2 scale=0...95(0=o1c ... 95=o8b)
+
