@@ -57,4 +57,11 @@ Check collision with other object(s)
 - returns integer random number between 0 to n-1
 ## abs(n)
 - returns absolute value of n
+## clamp(x,min,max)
+- returns x if min<=x<=max, otherwise returns either min or max which is the nearest to x.
+
+## print(values.... )
+- print string or number specified in argument list
+## locate(x,y)
+- set cursor position of print  
 
