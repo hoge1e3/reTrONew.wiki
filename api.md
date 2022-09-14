@@ -23,8 +23,13 @@ Check collision with other object(s)
 ## getkey(keyname)
 
 - Check key states
-- *keyname* is specified by string literal, currently only `"left"`, `"right"`, `"up"`, `"down"` and `"space"` are supported. 
+- *keyname* is specified by string literal, currently only `"left"`, `"right"`, `"up"`, `"down"`,`"w"`,`"a"`,`"s"`,`"d"` and `"space"` are supported. 
 - Returns 0 if the key is not pressed, 1 if the key is just pressed now, 2 if the key is pressed continuously.
+
+## stickX(n,v)/stickY(n,v)
+
+- returns X or Y direction of joystick with -v, 0, v
+- n is joystick id. 1 or 2 is real joystick. 0 is arrow keys and 3 is WASD keys.
 
 ## die()
 
