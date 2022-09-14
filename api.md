@@ -36,6 +36,10 @@ Check collision with other object(s)
 - Destroy the thread and erase sprite.
 - You can also destroy other object *t* using `t.die()`
 
+## loadPage(Class)
+
+- destroy all objects and create an instance of the Class. This is mainly used for changing scenes.
+
 ## screenOut()
 
 - Check whether this object is out of screen
