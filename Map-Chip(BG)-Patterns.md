@@ -23,7 +23,7 @@
   - It has also the limitations that there must not be 3 or more different colors in area separated by 8x1.  
 - If old '$pat_font' image is remains, delete from 'Image List' dialog.
 - Drag and drop the png file to the 'Image List' dialog.
-- In current version, the name below the image on 'Image List' dialog should be `$pat_spr` and put it to the first of the list, (order can be changed by ← or →　button)
+- In current version, the name below the image on 'Image List' dialog should be `$pat_font` and put it to the next to the `$pat_spr`, the [Sprite Patterns](SpritePatterns), (order can be changed by ← or →　button)
 
 ## Sample png file
 
