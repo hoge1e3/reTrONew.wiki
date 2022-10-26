@@ -45,11 +45,11 @@
       - `c`: The number represents sprite color, corresponding to MSX1 Color Code(0-15)
 - Variables and types
    - Basically, all types of values should be 16-bit signed integer(int16).
-   - The objects are also represented as int16, which refer the address of [Objects](memmap)
-   - The program running in preview mode can handle any types which JavaScript can handle, But it should NOT use any variables other than int16 and object reference.
-      - You cannot use floating point numbers, or integer values exceeds -0x8000 to 0x7fff. 
+   - The object references are also represented as int16, which refer the address of [Objects](memmap)
+   - The program running in preview mode can handle any types which JavaScript can handle, But it should NOT use any variables other than integer and object reference.
+      - You cannot use floating point numbers, or integer values that exceeds -0x8000 to 0x7fff. 
       - Object reference is limited to refer objects which is instantiated from classes defined in the user program. For example, JavaScript arrays or plain objects cannot not be referred.
-      - You cannot write string litrals except specific methods (for example [getkey](api#getkeykeyname) method can specify key name by string literal)
-   - Arrays should be set up in [Configurations](Configurations).  
+      - You cannot write string litrals except specific methods (for example, [print](api#print) can display strings and [getkey](api#getkeykeyname) method can specify key name by string literal)
+   - Arrays should be set up in [Configurations](Configurations). The array literal cannot be used.
    - As a not-so-far future work, library for float values, strings will be prepared. But the usage will be different from that of JavaScript.
 - See also [List of methods](api)
