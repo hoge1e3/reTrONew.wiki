@@ -11,9 +11,11 @@
    - The folders(ends with /) is system files, leave it. (If you mistakenly selected, return to top by select [Up]) 
 - Select Menu "Run" and select starting class. Then, the program runs in "Preview mode".
    - Preview mode is executed by Tonyu2(Run program in Javascript, NOT MSX)
-- While running in preview mode, press the button "to MSXPen" to generate the assembler code (will assembled by [pasmo](https://pasmo.speccy.org/)).
-   - The assemble code can be pasted at [MSXPen](https://msxpen.com/codes/-N8klu22ZKY0trVaYX66) site. 
-   - Run the WebMSX emulator in MSXPen page and your program runs in MSX!
+- While running in preview mode, press the button "to MSXPen" or "to 8bitworkshop" to generate the assembler code (will assembled by [z80asm](https://github.com/hoge1e3/trs80)). The assembler source code is automatically copied to clipboard.
+- The assemble code can be run follwing sites:
+   - [MSXPen](https://msxpen.com/codes/-N8klu22ZKY0trVaYX66): Paste the assembler code at the 'Asm' tab.
+   - [8bitworkshop](https://8bitworkshop.com/v3.10.0/?platform=msx): Paste the assembler code at the editor.
+- Press the button "Download ROM" to generate *.rom file, which can be run various MSX emulators. (MSX1 with 32KB+ RAM)
 - You can also [share your program with source code](export)
 
 ## Programming Guide
