@@ -1,7 +1,7 @@
 ## Preparation
 
-- If you have a your own website, the work can be uploaded 
-- If you don't have a your own website, register and login to ["Project Board"](Project-Board) 
+- If you have a your own website, the work can be uploaded. See the following instruction.
+- If you don't have a your own website, register and login to ["Project Board"](Project-Board) before reading the following instruction.
 (Currently main language is Japanese, The minimum instruction to user registation is shown in English)
 
 ## To export
