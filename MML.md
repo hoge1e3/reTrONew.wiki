@@ -52,26 +52,19 @@ Default length can be changed using `l`
 ~~~
 
 
-## オクターブ [o,>,<]
+## Octave change/shift [o,>,<]
 
-オクターブを変えるには
+number following `o` changes octave. The number is from 1 to 8.
 
 ~~~
 1[o4cdeo5cdeo3cde]
 ~~~
 
-のように、`o`の後にオクターブ番号をつけます。オクターブ番号は1から8までで、大きいほど高い音です。
-
-また`>`,`<`でそれぞれ1オクターブ上げ下げできます。(ピアノの鍵盤の配置に準拠しています．他のMMLでは逆になっているものもあるので注意してください)
-
-さっきの音は
+The previous MLL can also be written using `>`(shift current octave up),`<`(down)
 
 ~~~
 1[o4cde>cde<<cde]
 ~~~
-
-と書いても同じです
-
 
 ##  音量 [v]
 
