@@ -107,7 +107,8 @@ Number following `@jump` jumps to label corresponding to the number
 
 
 
-List of unimplemeted
+
+# List of unimplemeted
 ## Tie/slur [&] 
 ## Length add [^]
 ## Envelop select  [pa]
