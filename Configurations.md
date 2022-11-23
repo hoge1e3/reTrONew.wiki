@@ -8,7 +8,7 @@ To change configuration Open `Config` class
 - `th.count` : limits the max number of threads(=objects)
    - The value must not exceed 32, the number of sprites that MSX can display.  
    - Larger values increase memory usage for threads(=objects) and reduce the space available for user programs. See [Memory maps](memmap) for details.
-- `obj.limit` : optional. limits the max number of objects by classes.
+- `obj.limits` : optional. limits the max number of objects by classes.
    - This is plain JS object with the key is the class name, and the value is the max number of object for the class.
    - In addition to limiting the maximum number of objects, it also fixes the memory area for storing objects of a given class. 
       - This allows for more efficient collision detection, used in [crashTo](api#crashTotarget)
