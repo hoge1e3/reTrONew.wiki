@@ -66,128 +66,51 @@ The previous MLL can also be written using `>`(shift current octave up),`<`(down
 1[o4cde>cde<<cde]
 ~~~
 
-##  音量 [v]
+##  Volume[v]
 
 Number following `v` changes volume. The number is 0 to 15.
 
 
-## テンポ [t]
+## Tempo[t]
 
 Number following `t` changes the tempo. The number is 32 to 1023.
 Only one tempo can be specified for all channels.
 ~~~
 1[t120cdt150efg]
-2[gfedc]
+2[gfedc]; also changes tempo of channel 2
 ~~~
 
-チャンネル2はテンポの指定がありませんが、チャンネル1のテンポ
-が変化すると、それに応じてチャンネル2のテンポも変化します
 
-##  タイ/スラー [&] (未実装)
-
-&を２つの音の間に挟むと、スラーを意味します
+## Repeat [()]
 
 ~~~
-1[c&d]
+1[(cde)4];repeat cde 4 times
 ~~~
 
-２つの音が同じ音の場合、タイを意味します
-
 ~~~
-1[c&c]
+1[((cd)2ef)4];nested
 ~~~
 
-##  音長加算 [^]
+## Label and jumps [@label,@jump] 
 
-^は、直前に発声した音の長さを伸ばします
-^の後ろには長さを指定することができます
-
-`1[l8 c4^]` は、 `1[c4&c8]` と同じ，
-`1[c4^2]` は、 `1[c4&c2]` と同じです
-
-##  ディチューン [@dt] (未実装)
-
-`@dt`の後に数（-127～127)を付けると、音の高さが微妙にずれます
-
-~~~
-1[o4@dt1c] ;cより少し高い
-2[o4@dt-1c]  ;cより少し低い
-~~~
-
-上のMMLを演奏すると、チャンネル１と２の音の高さが
-少しだけ違うことによって「うなり」が発生します。
-
-##  ポルタメント [@por] (未実装)
-
-ポルタメントを発声します。
-  @por 開始声 終声 [長さ(省略可)]
-開始声と終声は音階(cdefgab及びそれらに+#-をつけたもの)
-を指定し、開始声の高さから終声の高さまでなめらかに高さが
-変わります。長さは、ポルタメント発声中の長さで、4なら4分音符と
-同じ長さです。
-
-@por ce 8 は、ドからミまで、8分音符の長さでポルタメントを発声します
-
-開始声と終声の間にオクターブ変更記号`<`,`>`が使えます
-@por c>c  は、ドから１オクターブ上のドまでのポルタメントを発声します
-
-## ビブラート [@lfo] (未実装)
-
-@lfo 速さ(0-127),振幅(0-127),遅延(0-255)
-
-## 減衰率  [ps]
-
-`ps`は音の減衰率を指定します。psの後に0-100の数字をつけます
-~~~
-1[ps5cde]
-1[ps20cde]
-~~~
-上の二つを聞き比べると、下の方が音がとぎれ気味になります
-
-## エンベロープ選択  [pa]
-
-`pa`は、エンベロープの種類を選択します。paの後に0-15の数字をつけます。
-
-エンベロープを変更するには、「エンベロープのエディット」を見てください(未実装)
-デフォルトで定義されているエンベロープには、次のようなものがあります。
-
-~~~
-1[ps5]
-1[pa0cde] ;単調に減衰する
-1[pa1cde] ;減衰した後一定の音量に落ち着く
-1[pa2cde] ;発声が遅れる。発声後は一定の音量
-1[pa3cde] ;発声後、音量が増加する。
-~~~
-
-## 繰り返し  [()]
-
-( )は、( )の後につけた数字の回数だけ繰り返し演奏します
-
-~~~
-1[(cde)4]
-~~~
-
-は、ドレミを４回繰り返します。
-
-~~~
-1[((cd)2ef)4]
-~~~
-
-のようなネスト構造も可能です。
-
-## ラベルとジャンプ [@label,@jump] 
-
-`@jump`にくると`@jump`の後に書いてある0-9の数字にしたがって、
-指定したラベルのある場所にジャンプします。
+Number following `@label` defines label. Number is a label number.
+Number following `@jump` jumps to label corresponding to the number
 
 ~~~
 1[fga]
 1[@label1]
-1[cde]
+1[cde]; repeat this infinitely
 1[@jump1]
 ~~~
 
-と書くと、「ファソラドレミドレミドレミドレミ...」と永久に演奏します．
+
+
+
+
+List of unimplemeted
+## Tie/slur [&] 
+## Length add [^]
+## Envelop select  [pa]
 
 ※現実装では次の制限があります．
 
