@@ -10,7 +10,7 @@
 - Select files you want to edit from filelist at left
    - The folders(ends with /) is system files, leave it. (If you mistakenly selected, return to top by select [Up]) 
 - Select Menu "Run" and select starting class. Then, the program runs in "Preview mode".
-   - Preview mode is executed by Tonyu2(Run program in Javascript, NOT MSX)
+   - Preview mode is executed by Tonyu2(Run program in Javascript, NOT in MSX)
 - While running in preview mode, press the button "to MSXPen" or "to 8bitworkshop" to generate the assembler code (will assembled by [z80asm](https://github.com/hoge1e3/trs80)). The assembler source code is automatically copied to clipboard.
 - The assemble code can be run follwing sites:
    - [MSXPen](https://msxpen.com/codes/-N8klu22ZKY0trVaYX66): Paste the assembler code at the 'Asm' tab.
