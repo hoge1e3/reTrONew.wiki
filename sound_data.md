@@ -12,4 +12,14 @@ Write MML and Press "Download MZO"
 
 # Play BGM /SE
 
-sound_playBGM($se_)
+```
+sound_playBGM($se_NAME);
+sound_playSE($se_NAME);
+```
+
+# Stop BGM
+
+```
+sound_stopBGM();
+```
+
