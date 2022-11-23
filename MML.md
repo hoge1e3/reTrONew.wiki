@@ -68,22 +68,13 @@ The previous MLL can also be written using `>`(shift current octave up),`<`(down
 
 ##  音量 [v]
 
-`v`は、音量を変えます。vの後に0-15を指定します。0は無音、15が最大です．
+Number following `v` changes volume. The number is 0 to 15.
 
-##  音量２ [@v]
-
-`@v`も、音量を変えます。@vの後に0-127を指定します。0は無音、127が最大です
-
-## 音色 [@]
-
-`@`は、音色を変えます。@の後に数字(0-95)を指定すると、それに対応した音色に変わります。
-
-詳しくは、「音色エディット」を見てください(未実装).
 
 ## テンポ [t]
 
-`t`はテンポを変えます。tの後に32-1023を指定します．全チャンネル共通で１つだけテンポを指定します．
-
+Number following `t` changes the tempo. The number is 32 to 1023.
+Only one tempo can be specified for all channels.
 ~~~
 1[t120cdt150efg]
 2[gfedc]
