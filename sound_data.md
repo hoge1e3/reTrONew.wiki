@@ -2,7 +2,7 @@
 
 Open [MezonetJS](https://www.tonyu.jp/MezonetJS/)
 
-Write MML and Press "Download MZO"
+Write [MML](MML) and Press "Download MZO"
 
 # Add Sound data
 * Open "Window" -> "Sound List"
