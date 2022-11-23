@@ -41,17 +41,16 @@ The default length is 4 (stands for 1/4 note).
 Default length can be changed using `l`
 
 ~~~
-1[l8ce4g+]; c,g+ is 1/8. e is 1/4.
+1[l8ce4g+]; length of c,g+ is 1/8. e is 1/4.
 ~~~
 
 
-'.'"は付点（もとの長さの半分の長さを追加）を意味します．
+`.` (Add half the original length)
 
 ~~~
-1[l4c.e8.]
+1[l4c.e8.];  c is (1/4+1/8), e is (1/8+1/16)
 ~~~
 
-とすれば、cは付点４分音符、eは付点８分音符になります
 
 ## オクターブ [o,>,<]
 
