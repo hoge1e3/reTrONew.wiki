@@ -15,7 +15,7 @@
 - The assemble code can be run follwing sites:
    - [MSXPen](https://msxpen.com/codes/-N8klu22ZKY0trVaYX66): Paste the assembler code at the 'Asm' tab.
    - [8bitworkshop](https://8bitworkshop.com/v3.10.0/?platform=msx): Paste the assembler code at the editor.
-- Press the button "Download ROM" to generate *.rom file, available on various MSX emulators. (MSX1 with 32KB+ RAM, original BASIC ROM or [cbios](https://cbios.sourceforge.net/) ROM)
+- Press the button "Download ROM" to generate *.rom file, available on various MSX emulators. (MSX1 with 32KB+ RAM or later, original BASIC ROM or [cbios](https://cbios.sourceforge.net/) ROM)
 - You can also [share your program with source code](export)
 
 ## Programming Guide
