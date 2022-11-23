@@ -31,22 +31,19 @@ Example
 ~~~
 
 
-## 長さ [l]
+## Length [l]
 
-音の長さを変えるには、
+To change length, add a number after each note.
 ~~~
 1[ce8a]
 ~~~
-のように後ろに数字を付けます。eは８分音符になり、c,aは
-デフォルトの長さ（最初は4分音符）です．
-
-デフォルトの長さを変えるには`l`の後に数字をつけます
+The default length is 4 (stands for 1/4 note). 
+Default length can be changed using `l`
 
 ~~~
-1[l8ce4g+]
+1[l8ce4g+]; c,g+ is 1/8. e is 1/4.
 ~~~
 
-とすれば、c,g+は8分音符、eは4分音符になります．
 
 '.'"は付点（もとの長さの半分の長さを追加）を意味します．
 
