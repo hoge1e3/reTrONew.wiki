@@ -1,4 +1,4 @@
-[sound_data]
+[sound_data](sound_data)
 
 # List of MML
 
