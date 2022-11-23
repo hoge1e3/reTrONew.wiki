@@ -78,4 +78,10 @@ Check collision with other object(s)
 - set PSG sound volume ch=0,1,2 vol=0...15
 ## sound_scale(ch, scale)
 - set PSG sound frequency with musical scale ch=0,1,2 scale=0...95(0=o1c ... 95=o8b)
+## sound_playBGM(music)
+- plays BGM
+- See [sound_data](sound_data) for details
+## sound_playSE(music)
+- plays SE
+- See [sound_data](sound_data) for details
 
