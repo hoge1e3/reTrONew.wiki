@@ -71,6 +71,9 @@ Check collision with other object(s)
 
 ## print(values.... )
 - print string or number specified in argument list
+## printf(format, values.... )
+- print values with specified format
+- Currenty only %d and %x are supported.
 ## locate(x,y)
 - set cursor position of print  
 
