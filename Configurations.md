@@ -25,5 +25,5 @@ To change configuration Open `Config` class
      - If configure as `"intArrays": {  "$colors": [9,7,3,11]  }`, You can read/write like `c=$colors[0];` or `$color[i]=15;` in your program, if the index is negative or bigger than 3, the result is undefined.
 - `consts` : optional. Defines constants with int16 value. The variable of constants cannot be changed but it makes the program a little bit faster and saves memory space.
   - The value shoule be a plain JS object 
-     - the key is the global variable name(begins with `$`)
-     - The value is the number which is assigned to the variable.
+     - the key is the name of constant(should begin with `$`)
+     - The value is the number which is assigned to the constant.
