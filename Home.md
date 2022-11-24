@@ -27,6 +27,7 @@
       - field declaration can be omitted
    - A `function` declaration is defined as a method
       - variables declared inside function using 'var' is local variables
+      - You can use `\` instead of `function`
    - Variable starts with `$` is a global variable. It is shared between all classes.
 - Supports pseud-parallel processing
    - Each object has its own 'thread'.
