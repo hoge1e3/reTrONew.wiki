@@ -2,7 +2,7 @@
 
 # Memory Map
 
-- fomr 4000h : reTrO-New System Program, Sprite/BG Patterms, Sound data
+- from 4000h : reTrO-New System Program, Sprite/BG Patterms, Sound data
 - from 8000h : Some part of reTrO-New System Program follwed by User Program.
 - from DA00h-th.count*256 to DA00h : Workarea for threads(=objects)
 - from DA00h to DC00h : Stack Area
