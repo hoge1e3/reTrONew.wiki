@@ -24,7 +24,7 @@ To change configuration Open `Config` class
      - A declared global variable treats as a constant which cannot be re-assigned. (But of cource, each element referred by the variable can be re-assigned)
   - example:
      - If configure as `"intArrays": {  "$colors": [9,7,3,11]  }`, You can read/write like `c=$colors[0];` or `$color[i]=15;` in your program, if the index is negative or bigger than 3, the result is undefined. You cannot re-assign like `$colors=$other_colors;`.
-- `consts` : optional. Defines constants with int16 value. The variable of constants cannot be changed but it makes the program a little bit faster and saves memory space.
+- `consts` : optional. Defines constants with int16 value. The variable of constants cannot be re-assigned but it makes the program a little bit faster and saves memory space.
   - The value shoule be a plain JS object 
      - the key is the name of constant(should begin with `$`)
      - The value is the number which is assigned to the constant.
