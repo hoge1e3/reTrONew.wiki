@@ -2,7 +2,7 @@
 
 # Memory Map
 
-reTrO-New System requires 32KB RAM from 8000h
+reTrO-New System is provided with 32KB ROM(4000h-0BFFFh) and requires 32KB RAM(8000h-0FFFFh)
 - from 4000h : reTrO-New System Program, Sprite/BG Patterms, Sound data. 
    - These program/data can be stored in ROM. In MSXPen, these are loaded to RAM from disk.
 - from 8000h : Some part of reTrO-New System Program follwed by User Program.
