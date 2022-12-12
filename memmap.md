@@ -9,6 +9,8 @@ reTrO-New System and User program is provided with 32KB ROM(4000h-0BFFFh) and re
    - In 8bitworkshop or *.rom file, This part is initially stored in ROM and copied to the RAM in same address on boot.
 - from DA00h-th.count*256 to DA00h : Workarea for threads(=objects)
    - Each thread(=object) uses 256 bytes, aligned from xx00h to xxFFh
-   - The last 4 bytes(xxFCh-xxFFh) is the code `31 sp_l sp_h c9`(Restore SP of the thread and RET) which is called when thread starts 
+   - The last 4 bytes(xxFCh-xxFFh) is the code `31 sp_l sp_h c9`(Restore SP of the thread and RET) which is called when thread starts.
+   - The area -xxFBh contains field values of this object.
+   - The area under field values is stack area for this thread.
 - from DA00h to DC00h : Stack Area
    - Stack area and size can be changed by setting values `sp.ini` and `stksize`in [Configurations](Configurations), It also changes workarea for threads.
