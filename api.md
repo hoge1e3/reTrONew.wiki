@@ -88,3 +88,9 @@ Check collision with other object(s)
 - plays SE
 - See [sound_data](sound_data) for details
 
+# Method available only in MSX
+The following methods cannot be used in preview mode.
+
+- peek(ad):  get byte value of address *ad*
+- peekw(ad): get word value of address *ad* (`peek(ad)+peek(ad+1)*256`)
+- asm_inline(code): insert assemble code. The return value is the value of HL register after executing *code*.
