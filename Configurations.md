@@ -31,6 +31,6 @@ To change configuration Open `Config` class
 - `chars` : optional. Defines strings (null-terminated char array). ReTrO-new does not support normal JavaScript strings. All strings should be defined in this section even in preview mode. 
   - The value shoule be a plain JS object 
      - The key is the name of global variable(should begin with `$`) 
-     - The value is ether the string or array of strings 
+     - The value is either the string or array of strings 
      - If the value is a string, the variable specified by the key points the address of first character of the string.
      - If the value is an array of strings, the variable points the array. Each element of the array points the each address of first character of the string.
