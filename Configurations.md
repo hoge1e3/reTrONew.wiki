@@ -26,5 +26,11 @@ To change configuration Open `Config` class
      - If configure as `"intArrays": {  "$colors": [9,7,3,11]  }`, You can read/write like `c=$colors[0];` or `$color[i]=15;` in your program, if the index is negative or bigger than 3, the result is undefined. You cannot re-assign like `$colors=$other_colors;`.
 - `consts` : optional. Defines constants with int16 value. The variable of constants cannot be re-assigned but it makes the program a little bit faster and saves memory space.
   - The value shoule be a plain JS object 
-     - the key is the name of constant(should begin with `$`)
+     - The key is the name of constant(should begin with `$`)
      - The value is the number which is assigned to the constant.
+- `chars` : optional. Defines strings (null-terminated char array). ReTrO-new does not support normal JavaScript strings. All strings should be defined in this section even in preview mode. 
+  - The value shoule be a plain JS object 
+     - The key is the name of global variable(should begin with `$`) 
+     - The value is ether the string or array of strings 
+     - If the value is a string, the variable specified by the key points the address of first character of the string.
+     - If the value is an array of strings, the variable points the array. Each element of the array points the each address of first character of the string.
