@@ -58,7 +58,10 @@ Check collision with other object(s)
 - Set MapChip(BG) at specified sprite corrdinates(`x`, `y`), with character code `p`
 ## map_getAt(x,y)
 - Get character code of MapChip(BG) at specified sprite corrdinates(`x`, `y`)
-
+## map_line(column, row, str, len);
+- Set sequence of MapChip(BG)s from (`column`, `row`) on the BG. 
+- The sequence is specifed by `str` (Set with `chars` in [Configurations](Configurations) ). 
+- The length of sequence is specified `len`
 ## div(x,y)
 - Returns x/y as integer, if the program is running in MSX, same as x/y. 
 - Since in preview mode x/y may be float. It is recommended to use this to keep compatibility between preview mode and MSX
