@@ -90,7 +90,7 @@ Check collision with other object(s)
 
 ## peek(ad)
 - get byte value of address *ad*
-- In preview mode, the valid addresses are limited to addresses of strings(See `consts` of [Configuration](Configuration)  ). This limitation is same in `peekw` `poke`
+- In preview mode, the valid addresses are limited to addresses of strings(See `chars` of [Configuration](Configuration)  ). This limitation is same in `peekw` `poke`
 
 ## peekw(ad)
 - get word value of address *ad*
