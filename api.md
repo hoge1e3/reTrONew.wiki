@@ -73,9 +73,10 @@ Check collision with other object(s)
 - returns x if min<=x<=max, otherwise returns either min or max which is the nearest to x.
 
 ## print(values.... )
-- print string or number specified in argument list
+- print string or number specified in argument list. Each *value* can be either string literal or expression.
 ## printf(format, values.... )
 - print values with specified format
+- *format* should be a string literal.
 - Currenty only %d, %s and %x are supported.
 ## locate(x,y)
 - set cursor position of print  
