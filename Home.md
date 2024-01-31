@@ -50,7 +50,7 @@
    - The program running in preview mode can handle any types which JavaScript can handle, But it should NOT use any variables other than integer and object reference.
       - You cannot use floating point numbers, or integer values that exceeds -0x8000 to 0x7fff. 
       - Object reference is limited to refer objects which is instantiated from classes defined in the user program. For example, JavaScript arrays or plain objects cannot not be referred.
-      - You cannot write string litrals except specific methods (for example, [print](api#print) can display strings and [getkey](api#getkeykeyname) method can specify key name by string literal)
+      - You cannot write string literals except specific methods (for example, [print](api#print) can display strings and [getkey](api#getkeykeyname) method can specify key name by string literal)
    - Arrays should be set up in [Configurations](Configurations). The array literal cannot be used.
    - As a future work, library for float values, strings will be prepared. But the usage will be different from that of JavaScript.
 - See also [List of methods](api)
