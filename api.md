@@ -102,7 +102,13 @@ Check collision with other object(s)
 ## poke(ad,v)
 - set byte value *v* of address *ad*
 
+# List of built-in global variables
+
+- `$frameCount` indicates elapsed time by frame since program startup.
+- `$screenWidth` `$screenHeight` indicates screen width and height, that cannot be rewriteen.
+
 # Method available only in MSX
 The following methods cannot be used in preview mode.
 
 - asm_inline(code): insert assemble code. The return value is the value of HL register after executing *code*.
+
