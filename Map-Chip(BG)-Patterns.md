@@ -17,7 +17,7 @@
 ## To use your original BG pattern
 
 - Create a png file named font.png, 
-- Both width and height in pixels shoud be dividable by 8.
+- Both width and height in pixels should be dividable by 8.
 - The image will be separated to chips with 8x8 pixels. The number of chips shoud less than 256.
 - You can use any color. But the actual color shown in MSX is limited to 15 colors pre-defined in MSX1 hardware
   - It is automatically convert into the nearest color in MSX1 color set.
