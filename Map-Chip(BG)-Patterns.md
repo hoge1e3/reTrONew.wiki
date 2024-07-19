@@ -16,10 +16,11 @@
 
 ## To use your original BG pattern
 
-- Create a png file named font.png, 256x64(It may be smaller than this).
-- BG will be separated to 8x8 chips
+- Create a png file named font.png, 
+- Both width and height in pixels shoud be dividable by 8.
+- The image will be separated to chips with 8x8 pixels. The number of chips shoud less than 256.
 - You can use any color. But the actual color shown in MSX is limited to 15 colors pre-defined in MSX1 hardware
-  - It is automatically convert into the most nearset color in MSX1 color set.
+  - It is automatically convert into the nearest color in MSX1 color set.
   - It has also the limitations that there must not be 3 or more different colors in area separated by 8x1.  
 - If old '$pat_font' image is remains, delete from 'Image List' dialog.
 - Drag and drop the png file to the 'Image List' dialog.
