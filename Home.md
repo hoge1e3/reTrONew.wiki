@@ -52,5 +52,5 @@
       - Object reference is limited to refer objects which is instantiated from classes defined in the user program. For example, JavaScript arrays or plain objects cannot not be referred.
       - You cannot write string literals except specific methods (for example, [print](api#print) can display strings and [getkey](api#getkeykeyname) method can specify key name by string literal)
    - Arrays should be set up in [Configurations](Configurations). The array literal cannot be used.
-   - As a future work, library for float values, strings will be prepared. But the usage will be different from that of JavaScript.
+   - Strings (or array of Strings) should be defined in [Configurations](Configurations) with null-terminated character pointers.
 - See also [List of methods](api) and [Optimization Tips](opt)
