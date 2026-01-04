@@ -111,4 +111,5 @@ Check collision with other object(s)
 The following methods cannot be used in preview mode.
 
 - asm_inline(code): insert assemble code. The return value is the value of HL register after executing *code*.
+  - Address of global variable for $`name` is labelled as gbl_`name`. You can access these variables in the assemble code.
 
