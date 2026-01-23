@@ -8,9 +8,9 @@
 - Select the chip you what to use.
 - Copy the value such as `$pat_font+1` shown in 'Chip No '
 - In your program, set the argument to such as [map_set](map_set), for example:  
-  - `map_set(10,10,$pat_font+1);`
-  - `if (map_get(10,10)==$pat_spr+1) .... `
-  - (In current version this is recommended to omit `$pat_font+` , for example `map_set(10, 10, 1);`)
+  - `map_set(10,10,1);`
+  - `if (map_get(10,10)==1) .... `
+  - (In current version, omit `$pat_font+` , for example `map_set(10, 10, 1);`)
 
 <img width="631" alt="image" src="https://user-images.githubusercontent.com/702891/185858279-a15c7265-6903-48d9-8317-bedbfae2b0ad.png">
 
