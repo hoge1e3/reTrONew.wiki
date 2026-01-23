@@ -4,7 +4,7 @@
 
 reTrO-New System and User program is provided with 32KB ROM(4000h-0BFFFh) and requires 32KB RAM(8000h-0FFFFh)
 - from 4000h : reTrO-New System Program, Sprite/BG Patterms, Sound data. 
-   - These program/data can be run in ROM. In MSXPen, these are loaded to RAM from disk.
+   - These program/data can be run in ROM. In MSXPen(has 64KB RAM), these are loaded to RAM from disk.
 - from 8000h : Some part of reTrO-New System Program follwed by User Program.
    - These programs should be run in RAM since they contain self-rewriting codes.
    - In 8bitworkshop or *.rom file, This part is initially stored in ROM and copied to the RAM in same address on boot.
