@@ -28,7 +28,7 @@ To change configuration Open `Config` class
   - The value shoule be a plain JS object 
      - The key is the name of constant(should begin with `$`)
      - The value is the number which is assigned to the constant.
-- `chars` : optional. Defines strings (null-terminated char array). ReTrO-new does not support normal JavaScript strings. All strings should be defined in this section even in preview mode. (String literals can be used in some parts of [Built-in functions ](api). )
+- `chars` : optional. Defines strings, null-terminated char array(char*) or array of them(char**). ReTrO-new does not support normal JavaScript strings. All strings should be defined in this section even in preview mode. (String literals can be used in some parts of [Built-in functions ](api). )
   - The value shoule be a plain JS object 
      - The key is the name of global variable(should begin with `$`) 
      - The value is either the string or array of strings 
